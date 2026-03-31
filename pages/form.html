@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NITE | Contacto</title>
+    <link href="https://fonts.googleapis.com/css?family=Rubik" rel="stylesheet"/>
+    <link rel="stylesheet" type="text/css" href="../assets/style.css" title="Luigi"/>
+  </head>
+
+  <body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="../assets/images/luigi.png" alt="Nite Logo" height="40px" title="Luigi"/>
+                <h1>NITE</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Sobre Mi</a></li>
+                <li><a href="proyects.html">Proyectos</a></li>
+                <li><a href="form.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="overlay">
+      <form action="submission.html" method="POST">
+        <h1 class="Titulo"><strong>Contactate Conmigo!</strong></h1>
+        <hr />
+        <section class="nombre-persona">
+          <label for="nombre">Nombre</label>
+          <br />
+          <input
+            type="text"
+            name="nombre"
+            id="nombre"
+            required
+            maxlength="20"
+            minlength="4"
+          />
+        </section>
+        <hr />
+        <section class="email-persona">
+          <label for="email">Email</label>
+          <br />
+          <input
+            type="email"
+            name="email"
+            id="email"
+            required
+            pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+          />
+        </section>
+        <hr />
+        <section class="Asunto-persona">
+          <label for="asunto">Asunto</label>
+          <br />
+          <input list="asuntos" id="asunto" name="asunto" required />
+          <datalist id="asuntos">
+            <option value="Oferta de Trabajo"></option>
+            <option value="Oferta de Pasantia"></option>
+            <option value="Te caigo Bien"></option>
+            <option value="Donarme Dinero"></option>
+          </datalist>
+        </section>
+        <section class="extra-info">
+          <label for="extra">Mensaje</label>
+          <br />
+          <textarea id="extra" name="extra" rows="3" cols="40"></textarea>
+        </section>
+        <section class="submission">
+          <p>Tu información sera procesada por mi persona...:D</p>
+          <br>
+          <input type="submit" value="Submit" />
+        </section>
+      </form>
+    </main>
+    <footer>
+        <div id="links-footer">
+            <a href="#">Privacy</a> <span>|</span>
+            <a href="#">Terms</a> <span>|</span>
+            <a href="#">FAQs</a> <span>|</span>
+            <a href="#">Help</a>
+        </div>
+        <p>NITE® All Rights Reserved. Designed by Nicolas Velasco</p>
+    </footer>
+  </body>
+</html>
